@@ -1,0 +1,6 @@
+{
+  "name": "EchoPay",
+  "description": "AI payment received soundbox with real-time voice alerts, smart notification parsing, and merchant earnings insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
